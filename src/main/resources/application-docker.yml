@@ -1,0 +1,16 @@
+management:
+  endpoint:
+    info:
+      enabled: true
+
+spring:
+  application:
+    name: ttt-gateway
+
+server:
+  port: 10000
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://ttt-eureka:8761/eureka/
